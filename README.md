@@ -1,5 +1,9 @@
 # Portfolio Value-at-Risk Engine — Nifty 50 / NSE
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://portfoliovarengine.streamlit.app/)
+
+**Live demo:** https://portfoliovarengine.streamlit.app/
+
 An interactive Streamlit app that downloads daily NSE prices with `yfinance` and measures the
 downside risk of a Nifty 50 stock portfolio:
 
